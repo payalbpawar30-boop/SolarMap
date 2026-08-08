@@ -1,4 +1,4 @@
-# ☀️ SolarMap — Rooftop Solar Panel Installer Finder & ROI Calculator
+#  SolarMap — Rooftop Solar Panel Installer Finder & ROI Calculator
 
 SolarMap helps homeowners estimate savings and Return on Investment (ROI) after
 installing rooftop solar panels, and connects them with verified local installers.
